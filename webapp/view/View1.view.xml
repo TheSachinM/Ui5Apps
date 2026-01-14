@@ -1,7 +1,112 @@
 <mvc:View controllerName="com.sap.project4.controller.View1"
     xmlns:mvc="sap.ui.core.mvc" displayBlock="true"
-    xmlns="sap.m">
-    <Page id="page" title="{i18n>title}">
-        <content />
+    xmlns="sap.m" xmlns:core="sap.ui.core">
+    <Page id="page" title="SEOP – Smart Enterprise Operations Platform">
+        <!-- Header Bar -->
+            <customHeader>
+                <Bar>
+                    <contentLeft>
+                        <Button icon="sap-icon://menu2" press="onOpenMenu"/>
+                    </contentLeft>
+
+                    <contentMiddle>
+                        <Title text="Smart Enterprise Operations Platform" />
+                    </contentMiddle>
+
+                    <contentRight>
+                        <Button icon="sap-icon://bell" />
+                        <Button icon="sap-icon://person-placeholder" />
+                    </contentRight>
+                </Bar>
+            </customHeader>
+        <content > 
+            <FlexBox
+                    wrap="Wrap"
+                    justifyContent="Start"
+                    alignItems="Start"
+                    class="sapUiSmallMargin">
+
+                    <!-- Asset Registry -->
+                    <GenericTile
+                        header="Asset Registry"
+                        subheader="Total Assets"
+                        press="onAssetPress"
+                        class="sapUiTinyMargin">
+                        <TileContent>
+                            <NumericContent
+                                value="1250"
+                                scale=""
+                                indicator="None"
+                                valueColor="Good"/>
+                        </TileContent>
+                    </GenericTile>
+
+                    <!-- Inspection Plans -->
+                    <GenericTile
+                        header="Inspection Plans"
+                        subheader="Pending"
+                        press="onInspectionPress"
+                        class="sapUiTinyMargin">
+                        <TileContent>
+                            <NumericContent
+                                value="12"
+                                valueColor="Critical"/>
+                        </TileContent>
+                    </GenericTile>
+
+                    <!-- Service Tasks -->
+                    <GenericTile
+                        header="Service Tasks"
+                        subheader="Open"
+                        press="onServicePress"
+                        class="sapUiTinyMargin">
+                        <TileContent>
+                            <NumericContent
+                                value="8"
+                                valueColor="Critical"/>
+                        </TileContent>
+                    </GenericTile>
+
+                    <!-- Spare Parts -->
+                    <GenericTile
+                        header="Spare Parts Hub"
+                        subheader="Low Stock"
+                        press="onInventoryPress"
+                        class="sapUiTinyMargin">
+                        <TileContent>
+                            <NumericContent
+                                value="5"
+                                valueColor="Error"/>
+                        </TileContent>
+                    </GenericTile>
+
+                    <!-- Logistics -->
+                    <GenericTile
+                        header="Asset Logistics"
+                        subheader="In Transit"
+                        press="onLogisticsPress"
+                        class="sapUiTinyMargin">
+                        <TileContent>
+                            <NumericContent
+                                value="4"
+                                valueColor="Good"/>
+                        </TileContent>
+                    </GenericTile>
+
+                    <!-- Analytics -->
+                    <GenericTile
+                        header="Operations Analytics"
+                        subheader="Live KPIs"
+                        press="onAnalyticsPress"
+                        class="sapUiTinyMargin">
+                        <TileContent>
+                            <NumericContent
+                                value="100%"
+                                valueColor="Good"/>
+                        </TileContent>
+                    </GenericTile>
+
+                </FlexBox>
+        </content>
     </Page>
 </mvc:View>
